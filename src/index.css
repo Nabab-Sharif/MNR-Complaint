@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 30% 15%;
+
+    --primary: 217 60% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 15% 90%;
+    --secondary-foreground: 217 60% 28%;
+
+    --muted: 210 15% 94%;
+    --muted-foreground: 215 10% 45%;
+
+    --accent: 217 45% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 72% 29%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 214 20% 85%;
+    --input: 214 20% 85%;
+    --ring: 217 60% 28%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 217 60% 22%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 217 60% 28%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 50% 30%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 217 40% 30%;
+    --sidebar-ring: 217 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-bengali antialiased;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(217 60% 28%), hsl(217 45% 40%));
+  }
+
+  .gradient-card {
+    background: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 20% 97%));
+  }
+
+  .shadow-card {
+    box-shadow: 0 2px 12px -2px hsl(217 60% 28% / 0.1), 0 1px 4px -1px hsl(217 60% 28% / 0.06);
+  }
+
+  .shadow-card-hover {
+    box-shadow: 0 8px 24px -4px hsl(217 60% 28% / 0.15), 0 2px 8px -2px hsl(217 60% 28% / 0.08);
+  }
+}

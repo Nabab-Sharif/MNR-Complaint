@@ -1,0 +1,1 @@
+ALTER TABLE public.employees ADD COLUMN is_hr_admin boolean NOT NULL DEFAULT false;

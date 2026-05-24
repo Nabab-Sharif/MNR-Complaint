@@ -1,0 +1,21 @@
+{
+  "name": "MNR Group Complaint System",
+  "short_name": "MNR Complaint",
+  "description": "MNR Group অভিযোগ ব্যবস্থাপনা সিস্টেম",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#1e3a6b",
+  "icons": [
+    {
+      "src": "/images/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/images/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
